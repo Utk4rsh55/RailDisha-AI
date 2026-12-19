@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: raildisha-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
+    envVars:
+      - key: RAILRADAR_API_KEY
+        sync: false
+      - key: HISTORY_DAYS
+        value: "10"

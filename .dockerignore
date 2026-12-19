@@ -1,0 +1,12 @@
+.git/
+.env
+node_modules/
+dist/
+data/kaggle/
+data/_tmp_buckets/
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+test/
+*.log

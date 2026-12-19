@@ -1,0 +1,44 @@
+{
+  "trained_at": "2026-12-19T06:51:54.639850Z",
+  "delay_models": {
+    "dataset": "Kaggle Indian Railways Delay Dataset (rxydenxd/indian-railways-delay-dataset)",
+    "date_range": {
+      "start": "2025-02-08",
+      "end": "2026-02-07"
+    },
+    "trains_sampled": 250,
+    "train_rows": 318767,
+    "test_rows": 126957,
+    "split_date": "2025-11-08",
+    "regression": {
+      "model": "LightGBM Regressor",
+      "mae_minutes": 23.38,
+      "rmse_minutes": 74.14,
+      "r2": 0.57,
+      "baseline_mean_mae_minutes": 43.38,
+      "baseline_persistence_mae_minutes": 25.3
+    },
+    "classification": {
+      "model": "LightGBM Classifier (delay > 0 min)",
+      "accuracy": 0.792,
+      "f1": 0.838,
+      "roc_auc": 0.87
+    }
+  },
+  "intent_model": {
+    "model": "TF-IDF (1-2 ngrams) + LogisticRegression",
+    "samples": 124,
+    "classes": [
+      "compare",
+      "history",
+      "predict",
+      "stations",
+      "status",
+      "time",
+      "unsupported"
+    ],
+    "cv_folds": 5,
+    "cv_accuracy": 0.694,
+    "cv_macro_f1": 0.697
+  }
+}

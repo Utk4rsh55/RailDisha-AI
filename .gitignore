@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+.venv/
+venv/
+data/*
+!data/raildisha.db
+!data/kaggle_delays.parquet
+*.db-journal
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db

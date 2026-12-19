@@ -1,0 +1,9 @@
+[project]
+name = "raildisha-ai"
+version = "2.0.0"
+description = "Indian Railways delay analytics, ML prediction, and conversational AI agent"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
